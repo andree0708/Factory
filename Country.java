@@ -1,0 +1,1 @@
+enum Country { COLOMBIA, MEXICO, ARGENTINA, CHILE }
